@@ -1,50 +1,700 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Financial Advisor Website</title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Licensed financial advisor India offering comprehensive financial planning, retirement planning, investment advisory, tax planning, insurance, and estate planning services.">
+    <meta name="keywords" content="financial advisor India, financial planning, retirement planning India, education planning, mutual fund SIP India, tax planning India, estate planning India, ESOP advisory, goal-based investing">
+    <title>Phuria Consultancy - Financial Advisor India | Expert Planning</title>
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Phuria Consultancy - Expert Financial Advisory India">
+    <meta property="og:description" content="Put your money on auto-grow. Licensed financial advisors helping families and professionals achieve financial goals.">
+    <meta property="og:type" content="website">
+    
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <header>
-      <h1>Financial Advisor</h1>
-      <nav>
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Analytics placeholder - Developer to add Google Analytics / Tag Manager -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script> -->
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Ctext x='10' y='40' font-family='Poppins, sans-serif' font-size='28' font-weight='700' fill='%23ffffff'%3EPHURIA%3C/text%3E%3Ctext x='10' y='55' font-family='Inter, sans-serif' font-size='10' fill='%2398d8e8' letter-spacing='2'%3ECONSULTANCY%3C/text%3E%3C/svg%3E" alt="Phuria Consultancy Logo" class="logo-img">
+                </div>
+                <nav class="nav" id="mainNav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact" class="cta-nav">Book Consultation</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
     </header>
-    <main>
-      <section id="services">
-        <h2>Our Services</h2>
-        <ul>
-          <li>Investment Planning</li>
-          <li>Retirement Planning</li>
-          <li>Estate Planning</li>
-          <li>Tax Planning</li>
-          <li>Education Planning</li>
-        </ul>
-      </section>
-      <section id="about">
-        <h2>About Us</h2>
-        <p>We are a team of experienced financial advisors dedicated to helping you achieve your financial goals.</p>
-      </section>
-      <section id="contact">
-        <h2>Contact Us</h2>
-        <form>
-          <label for="name">Name:</label>
-          <input type="text" id="name" name="name" required>
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
-          <label for="message">Message:</label>
-          <textarea id="message" name="message"></textarea>
-          <button type="submit">Send</button>
-        </form>
-      </section>
-    </main>
-    <footer>
-      <p>&copy; 2023 Financial Advisor</p>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-headline">Put Your Money on Auto-Grow</h1>
+                    <p class="hero-subhead">Expert financial planning that fits your life—whether you're building wealth, planning retirement, or protecting your family's future.</p>
+                    <p class="hero-subhead-2">We are licensed financial advisors serving salaried professionals, entrepreneurs, families and retirees across India with clear, jargon-free guidance.</p>
+                    <p class="hero-subhead-3">From goal-based investing to tax optimization and estate planning, we help you make confident decisions at every stage.</p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Book a Free 20-Min Consultation</a>
+                        <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+                    </div>
+                    <p class="hero-trust-line">We are licensed financial advisors and available for personalised consultations.</p>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-placeholder">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="200" cy="150" r="120" fill="#E8F4F8" opacity="0.5"/>
+                            <circle cx="200" cy="150" r="90" fill="#4AA5C0" opacity="0.3"/>
+                            <circle cx="200" cy="150" r="60" fill="#F59E42" opacity="0.8"/>
+                            <text x="200" y="160" text-anchor="middle" font-size="48" font-weight="700" fill="#0B4F6C">PC</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Financial Solutions</h2>
+                <p class="section-intro">From goal setting to execution, we guide you through every financial decision with clarity and care.</p>
+            </div>
+            <div class="service-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Financial Planning & Goal Setting</h3>
+                    <p>Map your cash flow, set clear milestones, and build a roadmap for every life goal—home purchase, children's education, or early retirement. We translate your dreams into actionable timelines.</p>
+                    <a href="#investment-planning" class="service-link">Learn more →</a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Investment Planning</h3>
+                    <p>Diversify across mutual funds (SIP & lump sum), direct equity, ETFs, bonds, government schemes, real estate, gold, REITs, and alternative investments. We help you pick the right mix for your risk appetite and time horizon.</p>
+                    <a href="#investment-planning" class="service-link">Explore options →</a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">🏖️</div>
+                    <h3>Retirement Planning</h3>
+                    <p>Calculate your corpus needs, design safe withdrawal strategies, optimize NPS and EPF contributions, and explore annuities. Retire with confidence, knowing your lifestyle is secured.</p>
+                    <a href="#retirement-planning" class="service-link">Plan retirement →</a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Education Planning</h3>
+                    <p>Set inflation-adjusted targets for school, college, or overseas education. We structure phased funding so tuition fees never catch you off guard.</p>
+                    <a href="#education-planning" class="service-link">Fund education →</a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Insurance & Risk Management</h3>
+                    <p>Right-size your life, health, critical illness, and disability cover. We break down term vs non-term options, helping you protect what matters most without overpaying.</p>
+                    <a href="#insurance-planning" class="service-link">Assess coverage →</a>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Tax & Estate Planning</h3>
+                    <p>Minimize tax drag with smart investment choices, strategic capital gains timing, and tax-efficient withdrawals. Structure wills, nominees, and trusts for smooth succession.</p>
+                    <a href="#tax-estate-planning" class="service-link">Optimize taxes →</a>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Corporate & Employee Benefits</h3>
+                    <p>Decode ESOPs, ESPP programs, gratuity, leave encashment, and salary structuring. We help professionals and business owners maximize total compensation.</p>
+                    <a href="#corporate-benefits" class="service-link">Understand benefits →</a>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3>Portfolio Review & Rebalancing</h3>
+                    <p>Regular health checks for your investments. We assess asset allocation, correlation, rebalancing needs, and recommend adjustments as markets and goals evolve.</p>
+                    <a href="#portfolio-review" class="service-link">Review portfolio →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services Sections -->
+    <section id="investment-planning" class="detailed-service">
+        <div class="container">
+            <h2>Investment Planning Across Asset Classes</h2>
+            <div class="service-details-grid">
+                <div class="detail-card">
+                    <h4>Mutual Funds (SIP & Lump Sum)</h4>
+                    <p>Start systematic investments or deploy lump sums across equity, debt, and hybrid funds tailored to your goals and risk profile.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Direct Equity & ETFs</h4>
+                    <p>Build a stock portfolio or use low-cost index ETFs for long-term wealth creation with transparency and flexibility.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Bonds, Debentures & Fixed Deposits</h4>
+                    <p>Secure stable income and capital preservation with curated fixed-income instruments suited to your liquidity needs.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Government Schemes</h4>
+                    <p>Leverage schemes like PPF, NSC, and SSY for tax benefits and guaranteed returns that align with family goals.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Real Estate & Gold Allocation</h4>
+                    <p>Diversify into tangible assets. We guide you on real estate timing, gold investment modes, and portfolio fit.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>REITs & Alternative Investments</h4>
+                    <p>Explore real estate investment trusts, P2P lending, private funds, and ESG/sustainable portfolios for diversification.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="retirement-planning" class="detailed-service alt-bg">
+        <div class="container">
+            <h2>Retirement Planning: Live Your Second Innings Fully</h2>
+            <p class="section-intro">Retiring well means more than saving—it's about knowing how much you need, when to start withdrawals, and how to make your corpus last.</p>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Corpus Modelling</h4>
+                        <p>We calculate your retirement number based on current expenses, inflation, and desired lifestyle.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Safe Withdrawal Strategies</h4>
+                        <p>Determine sustainable withdrawal rates to ensure your savings outlive you.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>NPS & EPF Optimization</h4>
+                        <p>Maximize contributions and tax benefits from National Pension System and provident funds.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Annuities & Pension Products</h4>
+                        <p>Evaluate immediate and deferred annuities for guaranteed lifetime income.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Get a Personalised Retirement Plan</a>
+        </div>
+    </section>
+
+    <section id="education-planning" class="detailed-service">
+        <div class="container">
+            <h2>Education Planning: Secure Your Child's Future</h2>
+            <p class="section-intro">Education costs rise faster than most other expenses. Plan early, invest systematically, and fund every milestone without stress.</p>
+            <div class="two-col-content">
+                <div class="content-col">
+                    <h4>Goal-Based Funding</h4>
+                    <p>Whether it's school fees, undergraduate college, or postgraduate studies abroad, we create dedicated investment buckets for each goal with clear timelines and contribution plans.</p>
+                </div>
+                <div class="content-col">
+                    <h4>Inflation-Adjusted Targets</h4>
+                    <p>Education inflation runs at 8–10% annually in India. We factor this into your targets, ensuring your corpus matches future costs—not today's tuition rates.</p>
+                </div>
+            </div>
+            <a href="#contact" class="btn btn-secondary">Start Goal Planning</a>
+        </div>
+    </section>
+
+    <section id="insurance-planning" class="detailed-service alt-bg">
+        <div class="container">
+            <h2>Insurance & Risk Management: Protect What Matters</h2>
+            <p class="section-intro">Insurance isn't about fear—it's about freedom. Right coverage lets you take risks, chase dreams, and sleep peacefully.</p>
+            <div class="service-details-grid">
+                <div class="detail-card">
+                    <h4>Life Insurance</h4>
+                    <p>Determine adequate cover (typically 10–15× annual income) and choose between pure term plans and hybrid products.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Health & Medical Insurance</h4>
+                    <p>Navigate base policies, super top-ups, family floaters, and critical illness riders to cover medical inflation.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Critical Illness & Disability Cover</h4>
+                    <p>Standalone or rider policies for cancer, stroke, heart disease, and income protection during disability.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>Term vs Non-Term Analysis</h4>
+                    <p>We clarify when a term plan is ideal and when ULIPs or endowment plans might serve dual goals—without jargon or sales pressure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tax-estate-planning" class="detailed-service">
+        <div class="container">
+            <h2>Tax Planning & Estate Planning</h2>
+            <div class="two-col-content">
+                <div class="content-col">
+                    <h3>Tax Planning & Optimization</h3>
+                    <p>Smart tax planning starts at investment selection—not at year-end. We help you leverage Section 80C, 80D, and LTCG rules, time capital gains realizations, and structure withdrawals to minimize tax drag over decades.</p>
+                    <ul class="simple-list">
+                        <li>Tax-saving investments (ELSS, PPF, NPS)</li>
+                        <li>Timing of capital gains (short-term vs long-term)</li>
+                        <li>Tax-efficient withdrawal sequencing in retirement</li>
+                        <li>New vs old tax regime comparison</li>
+                    </ul>
+                </div>
+                <div class="content-col">
+                    <h3>Estate Planning & Wills</h3>
+                    <p>A will isn't morbid—it's a gift to your loved ones. We guide you through beneficiary structuring, nominee setup, trust creation, and succession basics so your wealth transfers smoothly and tax-efficiently.</p>
+                    <ul class="simple-list">
+                        <li>Will drafting and registration guidance</li>
+                        <li>Nominee vs legal heir clarity</li>
+                        <li>Trust structures for business owners</li>
+                        <li>Gifting strategies during lifetime</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="corporate-benefits" class="detailed-service alt-bg">
+        <div class="container">
+            <h2>Corporate & Employee Benefits Advisory</h2>
+            <p class="section-intro">Your salary slip is just the start. ESOPs, gratuity, leave encashment, and salary structuring can add lakhs to your net worth—if you navigate them right.</p>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>ESOP & ESPP Advisory</h4>
+                        <p>Understand vesting schedules, exercise strategies, tax implications, and when to sell your stock options.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Gratuity & Leave Encashment</h4>
+                        <p>Plan for lump sum payouts at retirement or job change—optimize tax treatment and reinvestment.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                        <h4>Salary Structuring</h4>
+                        <p>Restructure components like HRA, LTA, car allowance, and NPS contributions to reduce taxable income legally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio-review" class="detailed-service">
+        <div class="container">
+            <h2>Portfolio Review, Asset Allocation & Behavioral Coaching</h2>
+            <div class="two-col-content">
+                <div class="content-col">
+                    <h4>Portfolio Construction & Rebalancing</h4>
+                    <p>Risk profiling, diversification across asset classes, correlation analysis, and periodic rebalancing to keep your portfolio aligned with your goals and risk tolerance.</p>
+                </div>
+                <div class="content-col">
+                    <h4>Behavioral Coaching & Discipline</h4>
+                    <p>Markets go up and down. We keep you disciplined with SIPs, milestone reviews, and rational decision-making—not panic selling or herd mentality.</p>
+                </div>
+            </div>
+            <div class="additional-services">
+                <h4>Additional Support Services</h4>
+                <div class="service-tags">
+                    <span class="tag">Cash Management & Emergency Funds</span>
+                    <span class="tag">Debt Management & Loan Structuring</span>
+                    <span class="tag">Onboarding & KYC Assistance</span>
+                    <span class="tag">Fund Selection & Switching</span>
+                    <span class="tag">Robo-Advice / Hybrid Options</span>
+                    <span class="tag">Compliance & Regulatory Guidance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works alt-bg">
+        <div class="container">
+            <h2>How We Work Together</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Discovery Call</h3>
+                    <p>Free 20-minute conversation to understand your goals, challenges, and financial situation.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Personalized Plan</h3>
+                    <p>We analyze your cash flow, assets, liabilities, and goals—then build a clear, actionable roadmap.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Implementation Support</h3>
+                    <p>We help with KYC, fund selection, policy purchase, and execution so nothing falls through the cracks.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Ongoing Reviews</h3>
+                    <p>Life changes. Markets change. We review quarterly or annually to keep you on track and adjust as needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"We were overwhelmed trying to plan for our daughter's education and our own retirement. Phuria Consultancy simplified everything—clear goals, disciplined SIPs, and regular check-ins. We finally feel in control."</p>
+                    <p class="testimonial-author">— Rajesh & Priya, Bangalore</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"As a startup employee with ESOPs, I had no idea how to handle vesting and taxes. Their ESOP advisory saved me lakhs in unnecessary tax and helped me build a real wealth plan around my equity."</p>
+                    <p class="testimonial-author">— Ankit S., Mumbai</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"After my father passed without a will, settling his estate was a nightmare. Now I have a proper succession plan, nominees updated, and peace of mind that my family won't face the same struggle."</p>
+                    <p class="testimonial-author">— Meera K., Pune</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about alt-bg">
+        <div class="container">
+            <h2>About Phuria Consultancy</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">We are a licensed financial advisory practice serving salaried professionals, entrepreneurs, families, and retirees across India.</p>
+                    <p>Our mission is simple: help you make confident financial decisions without the jargon, pressure, or hidden agendas. Whether you're just starting your career, mid-way through building wealth, or planning retirement, we meet you where you are.</p>
+                    <p>We don't sell products. We solve problems. Our recommendations are built on your goals, risk tolerance, and life stage—not commission structures or sales targets.</p>
+                    <p><strong>We are licensed financial advisors and available for personalised consultations.</strong> Every plan is tailored, every conversation is transparent, and every milestone is celebrated together.</p>
+                </div>
+                <div class="about-values">
+                    <h3>Our Values</h3>
+                    <ul class="values-list">
+                        <li><strong>Clarity over complexity:</strong> We speak your language, not textbook finance.</li>
+                        <li><strong>Goals before products:</strong> Your life goals drive every recommendation.</li>
+                        <li><strong>Long-term partnerships:</strong> We're here for decades, not one transaction.</li>
+                        <li><strong>Transparency:</strong> No hidden fees, no conflicts, no surprises.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2>Free Resources & Guides</h2>
+            <p class="section-intro">Download practical checklists and guides to kickstart your financial journey.</p>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h4>📄 Financial Health Checklist</h4>
+                    <p>15-point checklist to assess your current financial position and identify gaps.</p>
+                    <button class="btn btn-small" onclick="alert('Download feature: Developer to implement download link')">Download PDF</button>
+                </div>
+                <div class="resource-card">
+                    <h4>📊 Retirement Calculator</h4>
+                    <p>Simple spreadsheet to estimate your retirement corpus and monthly savings needed.</p>
+                    <button class="btn btn-small" onclick="alert('Download feature: Developer to implement download link')">Download Excel</button>
+                </div>
+                <div class="resource-card">
+                    <h4>📋 Insurance Coverage Guide</h4>
+                    <p>Step-by-step guide to determine how much life and health insurance you really need.</p>
+                    <button class="btn btn-small" onclick="alert('Download feature: Developer to implement download link')">Download PDF</button>
+                </div>
+                <div class="resource-card">
+                    <h4>💡 Tax Saving Strategies 2024</h4>
+                    <p>Overview of Section 80C, 80D, and capital gains optimization techniques.</p>
+                    <button class="btn btn-small" onclick="alert('Download feature: Developer to implement download link')">Download PDF</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq alt-bg">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What makes Phuria Consultancy different from other financial advisors?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We're goal-focused, not product-focused. As licensed advisors, we work for you—not for commissions from fund houses or insurers. Every recommendation is tailored to your unique situation, explained in plain language, and backed by transparent reasoning.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do I need a large portfolio to work with you?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. We serve clients at every stage—from young professionals starting their first SIP to retirees managing crores. What matters is your commitment to planning, not the size of your current portfolio.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do you charge for your services?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer transparent fee structures based on the scope of work—flat fees for one-time plans, annual retainers for ongoing advisory, or asset-based fees for portfolio management. We'll discuss pricing during your free discovery call.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can you help me if I already have investments and insurance?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We start with a full portfolio review—assessing what's working, what's not, and where there are gaps or redundancies. Then we optimize from there, keeping what's good and fixing what isn't.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you offer services across all of India?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. We work digitally with clients across urban and suburban India. Consultations happen via video call, and all documentation is handled online for your convenience.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What should I bring to the first consultation?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Just your goals and questions. If you have existing statements (investments, insurance, loans), great—but not mandatory for the first call. We'll guide you on what to gather as we move forward.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Are you regulated? What licenses do you hold?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we are licensed financial advisors registered with relevant Indian regulatory authorities. We operate under strict compliance and disclosure norms to protect your interests.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How often will we review my financial plan?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Typically quarterly or annually, depending on your needs and life stage. Major life events (marriage, childbirth, job change, inheritance) trigger ad hoc reviews to keep your plan current.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Start Your Financial Journey Today</h2>
+            <p class="section-intro">Book your free 20-minute consultation. No obligations, no sales pitch—just honest conversation about your goals.</p>
+            
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form" aria-label="Contact form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required aria-required="true" pattern="[0-9]{10}">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Area of Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="financial-planning">Financial Planning & Goal Setting</option>
+                                <option value="investment">Investment Planning</option>
+                                <option value="retirement">Retirement Planning</option>
+                                <option value="education">Education Planning</option>
+                                <option value="insurance">Insurance & Risk Management</option>
+                                <option value="tax-estate">Tax & Estate Planning</option>
+                                <option value="corporate">Corporate Benefits Advisory</option>
+                                <option value="portfolio-review">Portfolio Review</option>
+                                <option value="general">General Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Tell us about your goals (optional)</label>
+                            <textarea id="message" name="message" rows="4" placeholder="e.g., Planning retirement in 15 years, need help with child's education fund, want to review existing portfolio..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required aria-required="true">
+                            <label for="consent">I consent to being contacted by Phuria Consultancy regarding financial advisory services.</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Book Your Free Consultation</button>
+                        <p class="form-success" id="formSuccess" style="display: none;">Thank you! We'll be in touch within 24 hours.</p>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-detail">
+                            <strong>📞 Phone / WhatsApp:</strong>
+                            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                        </div>
+                        <div class="contact-detail">
+                            <strong>📧 Email:</strong>
+                            <p><a href="mailto:hello@phuriaconsultancy.com">hello@phuriaconsultancy.com</a></p>
+                        </div>
+                        <div class="contact-detail">
+                            <strong>🕒 Hours:</strong>
+                            <p>Mon–Sat: 9:00 AM – 7:00 PM IST<br>Sunday: By appointment</p>
+                        </div>
+                        <div class="contact-detail">
+                            <strong>📍 Serving:</strong>
+                            <p>All of India (Digital-first consultations)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-contact">
+                        <h4>Prefer instant messaging?</h4>
+                        <a href="https://wa.me/919876543210" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                            <span>💬</span> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Phuria Consultancy</h4>
+                    <p>Licensed financial advisors helping families and professionals achieve financial freedom across India.</p>
+                    <p class="tagline"><em>Put Your Money on Auto-Grow</em></p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#investment-planning">Investment Planning</a></li>
+                        <li><a href="#retirement-planning">Retirement Planning</a></li>
+                        <li><a href="#education-planning">Education Planning</a></li>
+                        <li><a href="#insurance-planning">Insurance Advisory</a></li>
+                        <li><a href="#tax-estate-planning">Tax & Estate Planning</a></li>
+                        <li><a href="#portfolio-review">Portfolio Review</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Get Started</h4>
+                    <p>Ready to take control of your financial future?</p>
+                    <a href="#contact" class="btn btn-secondary btn-small">Book Free Consultation</a>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p class="disclaimer"><strong>Disclaimer:</strong> This is not financial advice. For personalized guidance on your investments and financial planning, please consult a licensed financial advisor.</p>
+                    <p class="license-note">We are licensed financial advisors and available for personalised consultations.</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Phuria Consultancy. All rights reserved. | <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a></p>
+                </div>
+            </div>
+        </div>
     </footer>
-  </body>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">↑</button>
+
+    <!-- JavaScript -->
+    <script src="Backend.js"></script>
+    
+    <!-- Conversion Tracking Placeholder - Developer to implement -->
+    <!-- Example: Google Ads conversion on form submit, Facebook Pixel events, etc. -->
+</body>
 </html>

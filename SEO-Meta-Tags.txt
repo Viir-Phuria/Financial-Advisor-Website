@@ -1,0 +1,362 @@
+================================================================================
+PHURIA CONSULTANCY - SEO META TAGS & CONTENT
+Financial Advisory Website - India
+================================================================================
+
+========== PRIMARY META TAGS ==========
+
+Title Tag (Homepage):
+Phuria Consultancy - Financial Advisor India | Expert Planning
+
+Meta Description (Homepage):
+Licensed financial advisor India offering comprehensive financial planning, retirement planning, investment advisory, tax planning, insurance, and estate planning services.
+
+Character Count: Title = 59 chars ✓ | Description = 157 chars ✓
+
+
+========== PAGE-SPECIFIC META TAGS ==========
+
+--- SERVICES PAGE ---
+Title: Financial Planning Services India | Phuria Consultancy
+Description: Expert financial planning services: investment advisory, retirement planning, education funding, insurance, tax optimization, and estate planning across India.
+
+--- INVESTMENT PLANNING PAGE ---
+Title: Investment Planning & Mutual Fund SIP India | Phuria
+Description: Goal-based investment planning across mutual funds, SIP, equity, ETFs, bonds, real estate, and alternative investments. Licensed advisors, transparent advice.
+
+--- RETIREMENT PLANNING PAGE ---
+Title: Retirement Planning India | Corpus & NPS Advisory
+Description: Plan your retirement with confidence. Corpus modeling, safe withdrawal strategies, NPS optimization, and annuity guidance from licensed financial advisors.
+
+--- EDUCATION PLANNING PAGE ---
+Title: Education Planning & Child Future Fund India | Phuria
+Description: Inflation-adjusted education funding for school, college, and overseas studies. Goal-based planning with systematic investment strategies.
+
+--- INSURANCE PLANNING PAGE ---
+Title: Insurance Advisory India | Life, Health & Risk Management
+Description: Right-size your insurance coverage. Life, health, critical illness, and disability insurance advisory. Term vs non-term analysis with no sales pressure.
+
+--- TAX & ESTATE PLANNING PAGE ---
+Title: Tax Planning & Estate Planning India | Phuria Consultancy
+Description: Minimize tax drag with smart strategies. Will drafting, trust structures, nominee setup, and succession planning for Indian families and businesses.
+
+--- CORPORATE BENEFITS PAGE ---
+Title: ESOP Advisory & Corporate Benefits India | Phuria
+Description: Navigate ESOPs, ESPP, gratuity, leave encashment, and salary structuring. Maximize total compensation with expert corporate benefits advisory.
+
+--- ABOUT PAGE ---
+Title: About Phuria Consultancy | Licensed Financial Advisors India
+Description: Licensed financial advisory practice serving professionals, entrepreneurs, families, and retirees across India with transparent, goal-focused planning.
+
+--- CONTACT PAGE ---
+Title: Contact Phuria Consultancy | Free Financial Planning Consultation
+Description: Book your free 20-minute financial planning consultation. Speak with licensed advisors about your goals, investments, retirement, or insurance needs.
+
+--- FAQ PAGE ---
+Title: Financial Planning FAQ India | Phuria Consultancy
+Description: Common questions about financial planning, investment advisory, fees, services, and working with licensed financial advisors in India.
+
+
+========== OPEN GRAPH (SOCIAL MEDIA) TAGS ==========
+
+og:title = Phuria Consultancy - Expert Financial Advisory India
+og:description = Put your money on auto-grow. Licensed financial advisors helping families and professionals achieve financial goals.
+og:type = website
+og:url = https://www.phuriaconsultancy.com
+og:image = https://www.phuriaconsultancy.com/images/og-image.jpg
+og:site_name = Phuria Consultancy
+og:locale = en_IN
+
+Twitter Card:
+twitter:card = summary_large_image
+twitter:title = Phuria Consultancy - Financial Advisor India
+twitter:description = Licensed financial advisors offering comprehensive planning, investment advisory, retirement, and tax planning across India.
+twitter:image = https://www.phuriaconsultancy.com/images/twitter-card.jpg
+
+
+========== STRUCTURED DATA (JSON-LD) ==========
+
+--- Local Business Schema ---
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "Phuria Consultancy",
+  "description": "Licensed financial advisory practice serving salaried professionals, entrepreneurs, families and retirees across India.",
+  "url": "https://www.phuriaconsultancy.com",
+  "logo": "https://www.phuriaconsultancy.com/images/logo.png",
+  "image": "https://www.phuriaconsultancy.com/images/office.jpg",
+  "priceRange": "Consultation fees vary",
+  "telephone": "+91-98765-43210",
+  "email": "hello@phuriaconsultancy.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "IN",
+    "addressRegion": "India"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
+  "serviceType": ["Financial Planning", "Investment Advisory", "Retirement Planning", "Tax Planning", "Insurance Advisory", "Estate Planning"],
+  "slogan": "Put Your Money on Auto-Grow"
+}
+
+--- Organization Schema ---
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Phuria Consultancy",
+  "url": "https://www.phuriaconsultancy.com",
+  "logo": "https://www.phuriaconsultancy.com/images/logo.png",
+  "sameAs": [
+    "https://www.linkedin.com/company/phuria-consultancy",
+    "https://twitter.com/phuriaconsult",
+    "https://www.facebook.com/phuriaconsultancy"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-98765-43210",
+    "contactType": "Customer Service",
+    "areaServed": "IN",
+    "availableLanguage": ["en", "hi"]
+  }
+}
+
+--- FAQ Schema (Sample - add to FAQ page) ---
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What makes Phuria Consultancy different from other financial advisors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We're goal-focused, not product-focused. As licensed advisors, we work for you—not for commissions from fund houses or insurers. Every recommendation is tailored to your unique situation, explained in plain language, and backed by transparent reasoning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a large portfolio to work with you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We serve clients at every stage—from young professionals starting their first SIP to retirees managing crores. What matters is your commitment to planning, not the size of your current portfolio."
+      }
+    }
+  ]
+}
+
+
+========== SEO KEYWORDS (PRIMARY) ==========
+
+High Priority:
+- financial advisor India
+- financial planning India
+- retirement planning India
+- investment advisory India
+- tax planning India
+- mutual fund SIP India
+- estate planning India
+- licensed financial advisor
+- goal-based investing
+
+Medium Priority:
+- education planning India
+- insurance advisory India
+- ESOP advisory India
+- NPS planning India
+- portfolio management India
+- wealth management India
+- financial consultant India
+- retirement corpus calculation
+- tax saving investments India
+
+Long-Tail Keywords:
+- best financial advisor for retirement planning India
+- how to plan retirement in India
+- mutual fund SIP investment strategy
+- ESOP tax planning India
+- education fund planning for children India
+- comprehensive financial planning services
+- fee-only financial advisor India
+- goal-based financial planning
+- retirement planning for 40s India
+- portfolio review and rebalancing services
+
+
+========== SEO KEYWORDS (SEMANTIC) ==========
+
+Related Terms to Include Naturally:
+- wealth creation
+- asset allocation
+- risk profiling
+- financial goals
+- investment portfolio
+- retirement corpus
+- systematic investment plan
+- capital gains tax
+- health insurance
+- term insurance
+- emergency fund
+- debt management
+- inflation-adjusted planning
+- financial freedom
+- passive income
+- wealth preservation
+- succession planning
+- KYC assistance
+- fund selection
+- expense ratio
+
+
+========== CONTENT OPTIMIZATION TIPS ==========
+
+1. Use keywords naturally in:
+   - Page titles (H1)
+   - Section headings (H2, H3)
+   - First 100 words of page content
+   - Image alt text
+   - Internal link anchor text
+   - Meta descriptions
+
+2. Content Depth:
+   - Homepage: 800-1000 words
+   - Service pages: 1200-1500 words each
+   - Blog posts (if added): 1500-2500 words
+   - FAQ page: 1000+ words
+
+3. Internal Linking:
+   - Link service pages to each other
+   - Link from homepage to all key services
+   - Use descriptive anchor text
+   - Create content hub structure
+
+4. External Linking:
+   - Link to regulatory bodies (SEBI, IRDAI, PFRDA)
+   - Reference government schemes (PPF, NPS, etc.)
+   - Cite reputable financial sources
+
+5. Mobile Optimization:
+   - Responsive design (already implemented)
+   - Fast loading times
+   - Touch-friendly buttons
+   - Readable font sizes
+
+6. Page Speed:
+   - Compress images
+   - Minify CSS/JS
+   - Enable browser caching
+   - Use CDN for static assets
+
+
+========== LOCAL SEO (FOR GOOGLE MY BUSINESS) ==========
+
+Business Name: Phuria Consultancy
+Category: Financial Consultant
+Secondary Categories: Investment Service, Financial Planner
+
+Business Description:
+Licensed financial advisory practice offering comprehensive financial planning, investment advisory, retirement planning, tax optimization, insurance guidance, and estate planning services to salaried professionals, entrepreneurs, families, and retirees across India. We provide goal-based, jargon-free advice with complete transparency.
+
+Services to List:
+- Financial Planning
+- Investment Advisory
+- Retirement Planning
+- Education Planning
+- Insurance Advisory
+- Tax Planning
+- Estate Planning
+- ESOP Advisory
+- Portfolio Review
+
+
+========== ROBOTS.TXT RECOMMENDATIONS ==========
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Sitemap: https://www.phuriaconsultancy.com/sitemap.xml
+
+
+========== SITEMAP STRUCTURE ==========
+
+Priority Pages (Priority 1.0):
+- Homepage (/)
+- Services (/services)
+- Contact (/contact)
+
+High Priority (Priority 0.8):
+- Investment Planning (/services/investment-planning)
+- Retirement Planning (/services/retirement-planning)
+- Insurance Advisory (/services/insurance)
+- About (/about)
+
+Medium Priority (Priority 0.6):
+- Education Planning (/services/education-planning)
+- Tax & Estate Planning (/services/tax-estate-planning)
+- Corporate Benefits (/services/corporate-benefits)
+- Portfolio Review (/services/portfolio-review)
+- FAQ (/faq)
+- Resources (/resources)
+
+Update Frequency:
+- Homepage: Weekly
+- Service pages: Monthly
+- Blog (if added): Weekly
+- Contact: Monthly
+
+
+========== ANALYTICS & TRACKING ==========
+
+Google Analytics 4:
+- Track page views
+- Track scroll depth (25%, 50%, 75%, 100%)
+- Track form submissions
+- Track button clicks (CTAs)
+- Track service link clicks
+- Track resource downloads
+- Track outbound links
+
+Conversion Goals:
+1. Contact form submission
+2. Phone click (mobile)
+3. WhatsApp click
+4. Resource download
+5. Service page visit (qualified lead)
+6. Time on site > 3 minutes
+7. Pages per session > 3
+
+Google Tag Manager Events:
+- form_submit
+- cta_click
+- service_interest
+- resource_download
+- scroll_depth
+- outbound_click
+
+
+========== CANONICAL URLS ==========
+
+Set canonical tags to avoid duplicate content:
+<link rel="canonical" href="https://www.phuriaconsultancy.com/" />
+
+Ensure consistency:
+- Use HTTPS
+- Include or exclude www consistently
+- Use lowercase URLs
+- Avoid trailing slashes (or use consistently)
+
+
+========== HREFLANG (IF MULTI-LANGUAGE) ==========
+
+If you add Hindi/other languages:
+<link rel="alternate" hreflang="en-in" href="https://www.phuriaconsultancy.com/en/" />
+<link rel="alternate" hreflang="hi-in" href="https://www.phuriaconsultancy.com/hi/" />
+<link rel="alternate" hreflang="x-default" href="https://www.phuriaconsultancy.com/" />
+
+
+================================================================================
+END OF SEO META TAGS & CONTENT DOCUMENT
+================================================================================
