@@ -1,0 +1,17 @@
+SEO Meta
+Title: Phuria Consultancy | Financial Advisor India
+Description: Licensed financial advisor in India for financial planning, mutual fund SIPs, retirement and education planning, insurance, tax and estate planning. Book a free 20‑min consultation.
+Keywords: financial advisor India, financial planning, retirement planning India, education planning, mutual fund SIP India, tax planning India, estate planning India, ESOP advisory, goal-based investing
+
+Open Graph
+og:title: Phuria Consultancy | Financial Advisor India
+og:description: Licensed, human financial advice for planning, investing, insurance and taxes. Book a free 20‑min consultation.
+og:type: website
+og:url: https://www.phuriaconsultancy.example
+og:image: https://www.phuriaconsultancy.example/og-image.jpg
+
+Twitter Cards
+twitter:card: summary_large_image
+twitter:title: Phuria Consultancy | Financial Advisor India
+twitter:description: Plan with clarity. Invest with discipline. Human advice for Indian investors.
+twitter:image: https://www.phuriaconsultancy.example/og-image.jpg
