@@ -1,50 +1,238 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Financial Advisor Website</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phuria Consultancy | Financial Advisor India</title>
+    <meta name="description" content="Licensed financial advisor in India for financial planning, mutual fund SIPs, retirement and education planning, insurance, tax and estate planning. Book a free 20‑min consultation." />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Optional: Google Tag Manager / Analytics (developer to add) -->
+    <!--
+      <script>/* GTM / GA placeholder */</script>
+    -->
   </head>
   <body>
-    <header>
-      <h1>Financial Advisor</h1>
-      <nav>
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="Phuria Consultancy home">Phuria Consultancy</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a class="btn btn-primary" href="#contact">Book consultation</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <main>
-      <section id="services">
-        <h2>Our Services</h2>
-        <ul>
-          <li>Investment Planning</li>
-          <li>Retirement Planning</li>
-          <li>Estate Planning</li>
-          <li>Tax Planning</li>
-          <li>Education Planning</li>
-        </ul>
+
+    <main id="main">
+      <!-- Hero -->
+      <section id="home" class="hero" role="region" aria-label="Hero">
+        <div class="container hero-inner">
+          <h1 class="hero-title">Plan with clarity. Invest with discipline. Live with confidence.</h1>
+          <p class="hero-tag">We are licensed financial advisors and available for personalised consultations.</p>
+          <ul class="hero-points" role="list">
+            <li>End‑to‑end financial planning for busy professionals and families</li>
+            <li>Goal‑based investing with tax‑smart, diversified portfolios</li>
+            <li>Protection first: right insurance, emergency fund, and reviews</li>
+          </ul>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#contact">Book a free 20‑min consultation</a>
+            <a class="btn btn-secondary" href="#services">Get a personalised plan</a>
+            <a class="btn btn-tertiary" href="#goal-start">Start goal planning</a>
+          </div>
+          <p class="disclaimer micro">No guaranteed returns. We offer guidance that aligns with Indian regulations.</p>
+        </div>
       </section>
-      <section id="about">
-        <h2>About Us</h2>
-        <p>We are a team of experienced financial advisors dedicated to helping you achieve your financial goals.</p>
+
+      <!-- Service Cards -->
+      <section id="services" class="section" aria-labelledby="services-title">
+        <div class="container">
+          <h2 id="services-title">What we do</h2>
+          <p class="section-lead">Trusted, human advice across planning, investing and protection. Simple language. Actionable steps.</p>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Financial Planning & Goal Setting</h3>
+              <p>Cash‑flow mapping, goals, timelines and prioritisation for goal‑based investing.</p>
+            </article>
+            <article class="card">
+              <h3>Investment Planning</h3>
+              <p>Mutual fund SIP India, ETFs, direct equity, bonds, deposits, and more.</p>
+            </article>
+            <article class="card">
+              <h3>Insurance & Risk Management</h3>
+              <p>Right cover for life, health, disability and critical illness—no overselling.</p>
+            </article>
+            <article class="card">
+              <h3>Retirement Planning India</h3>
+              <p>Corpus modelling, safe withdrawals, NPS/EPF top‑ups and annuity choices.</p>
+            </article>
+            <article class="card">
+              <h3>Education Planning</h3>
+              <p>Inflation‑adjusted targets and phased funding for your child’s education.</p>
+            </article>
+            <article class="card">
+              <h3>Tax & Estate Planning</h3>
+              <p>Tax planning India, capital‑gains timing, wills, nominees and succession basics.</p>
+            </article>
+            <article class="card">
+              <h3>Corporate & Employee Benefits</h3>
+              <p>ESOP advisory, salary structuring, gratuity and leave encashment guidance.</p>
+            </article>
+            <article class="card">
+              <h3>Portfolio Reviews</h3>
+              <p>Risk profiling, asset allocation, rebalancing and disciplined review checklists.</p>
+            </article>
+          </div>
+        </div>
       </section>
-      <section id="contact">
-        <h2>Contact Us</h2>
-        <form>
-          <label for="name">Name:</label>
-          <input type="text" id="name" name="name" required>
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
-          <label for="message">Message:</label>
-          <textarea id="message" name="message"></textarea>
-          <button type="submit">Send</button>
-        </form>
+
+      <!-- Why Us -->
+      <section id="why-us" class="section alt" aria-labelledby="why-title">
+        <div class="container">
+          <h2 id="why-title">Why Phuria Consultancy</h2>
+          <div class="pillars">
+            <div class="pillar">
+              <h3>Clarity over jargon</h3>
+              <p>We translate finance into everyday language so decisions feel easy and informed.</p>
+            </div>
+            <div class="pillar">
+              <h3>Process over predictions</h3>
+              <p>Goal‑based frameworks, diversified portfolios and risk management—not guesses.</p>
+            </div>
+            <div class="pillar">
+              <h3>Always-on support</h3>
+              <p>From KYC and implementation to periodic reviews, we stay with you at each step.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section" aria-labelledby="testimonials-title">
+        <div class="container">
+          <h2 id="testimonials-title">Client stories</h2>
+          <div class="testimonial-grid">
+            <figure class="testimonial">
+              <blockquote>
+                “Clear, practical advice. We consolidated policies, started disciplined SIPs and now track goals with confidence.”
+              </blockquote>
+              <figcaption>— Priya & Anuj, Bengaluru</figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>
+                “They explained ESOP taxes in plain English and built a plan for vesting, sales and diversification.”
+              </blockquote>
+              <figcaption>— Rohan, Startup professional, Pune</figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>
+                “Our retirement plan balances income needs with safety. Reviews every 6 months keep us on track.”
+              </blockquote>
+              <figcaption>— Kavita & Manoj, Mumbai</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section alt" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Do you guarantee returns?</summary>
+              <p>No. Markets are unpredictable. We focus on asset allocation, costs, discipline and risk control—factors you can manage.</p>
+            </details>
+            <details>
+              <summary>How do you build my portfolio?</summary>
+              <p>We assess goals, horizon and risk profile, then use diversified assets like mutual funds, ETFs, bonds and deposits. We rebalance periodically.</p>
+            </details>
+            <details>
+              <summary>Can you help with insurance?</summary>
+              <p>Yes. We advise on term life, health/medical, critical illness and disability cover. We analyse term vs non‑term and policy suitability.</p>
+            </details>
+            <details>
+              <summary>Do you work remotely across India?</summary>
+              <p>Yes. Most meetings are digital‑first. We serve clients across urban and suburban India.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources -->
+      <section id="resources" class="section" aria-labelledby="resources-title">
+        <div class="container">
+          <h2 id="resources-title">Resources & checklists</h2>
+          <ul class="resource-list" role="list">
+            <li><a href="#" download>Goal planning checklist (PDF)</a></li>
+            <li><a href="#" download>Protection & emergency fund checklist (PDF)</a></li>
+            <li><a href="#" download>Investment policy statement template (PDF)</a></li>
+          </ul>
+          <p class="micro">Optional: conversion tracking can be added to downloads. <!-- developer to wire events --></p>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section alt" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title">Book your consultation</h2>
+          <p>Tell us a little about your goals and we’ll get back within one business day.</p>
+          <form class="contact-form" aria-describedby="form-note" action="#" method="post">
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required autocomplete="name" />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" />
+            </div>
+            <div class="form-row">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" rows="4" placeholder="e.g., retirement planning, mutual fund SIPs, ESOP advisory"></textarea>
+            </div>
+            <div class="form-row-inline">
+              <label class="checkbox">
+                <input type="checkbox" id="consent" required />
+                <span>I understand this is an enquiry. Advice is provided only after engagement.</span>
+              </label>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send enquiry</button>
+              <a class="btn btn-secondary" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
+            </div>
+            <p id="form-note" class="micro">We respond within 1 business day. Your data is used only to contact you.</p>
+            <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section id="goal-start" class="section compact">
+        <div class="container">
+          <h2>Ready to start goal‑based investing?</h2>
+          <p>Set your priorities, automate your mutual fund SIPs and review annually.</p>
+          <a class="btn btn-primary" href="#contact">Get started</a>
+        </div>
       </section>
     </main>
-    <footer>
-      <p>&copy; 2023 Financial Advisor</p>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p class="footer-brand">Phuria Consultancy</p>
+        <p class="micro">This is not financial advice. For personalized guidance on your investments and financial planning, please consult a licensed financial advisor</p>
+        <p class="micro">© 2025 Phuria Consultancy • All rights reserved.</p>
+      </div>
     </footer>
+
+    <script src="Backend.js" defer></script>
+    <!-- Optional: conversion tracking snippet (developer to add) -->
   </body>
 </html>
