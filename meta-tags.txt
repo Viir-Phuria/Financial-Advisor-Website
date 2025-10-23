@@ -1,0 +1,82 @@
+PHURIA CONSULTANCY - META TAGS & SEO CONTENT
+===============================================
+
+HOME PAGE:
+Title: Phuria Consultancy - Licensed Financial Advisory India | Financial Planning & Investment Services
+Description: Licensed financial advisor India offering comprehensive financial planning, mutual fund SIP, retirement planning, tax optimization, and goal-based investing for professionals and families.
+Keywords: financial advisor India, financial planning, retirement planning India, education planning, mutual fund SIP India, tax planning India, estate planning India, ESOP advisory, goal-based investing
+
+ABOUT PAGE:
+Title: About Phuria Consultancy - Licensed Financial Advisors India
+Description: Meet our team of licensed financial advisors in India. We provide transparent, personalized financial planning and investment advisory services for professionals and families.
+Keywords: licensed financial advisor India, financial planning team, investment advisory India, financial consultant
+
+SERVICES PAGE:
+Title: Financial Advisory Services India - Investment, Retirement & Tax Planning
+Description: Comprehensive financial advisory services including investment planning, retirement planning, tax optimization, insurance advisory, and estate planning for Indian families.
+Keywords: financial advisory services India, investment planning, retirement planning, tax planning, insurance advisory, estate planning
+
+INVESTMENT PLANNING PAGE:
+Title: Investment Planning India - Mutual Funds, SIP, Equity & Portfolio Management
+Description: Expert investment planning services in India. Get personalized mutual fund SIP strategies, equity portfolio management, and diversified investment solutions.
+Keywords: investment planning India, mutual fund SIP, equity investment, portfolio management, diversified investments, goal-based investing
+
+INSURANCE PAGE:
+Title: Insurance Advisory India - Life, Health & Risk Management Solutions
+Description: Comprehensive insurance advisory services in India. Get expert guidance on life insurance, health insurance, and risk management for complete financial protection.
+Keywords: insurance advisory India, life insurance, health insurance, risk management, term insurance, medical insurance
+
+RETIREMENT PLANNING PAGE:
+Title: Retirement Planning India - NPS, EPF & Pension Advisory Services
+Description: Secure your retirement with expert retirement planning services in India. NPS optimization, EPF guidance, and pension planning for a comfortable retirement.
+Keywords: retirement planning India, NPS planning, EPF optimization, pension planning, retirement corpus, annuity planning
+
+EDUCATION PLANNING PAGE:
+Title: Education Planning India - Child Education Fund & College Planning
+Description: Plan your child's education with expert education planning services in India. Inflation-adjusted education funding and goal-based education savings strategies.
+Keywords: education planning India, child education fund, college planning, education savings, education investment
+
+TAX & ESTATE PLANNING PAGE:
+Title: Tax & Estate Planning India - Tax Optimization & Wealth Transfer
+Description: Expert tax planning and estate planning services in India. Tax-saving investments, capital gains optimization, and wealth transfer strategies.
+Keywords: tax planning India, estate planning India, tax optimization, wealth transfer, tax-saving investments, capital gains
+
+CORPORATE BENEFITS PAGE:
+Title: Corporate Benefits Advisory India - ESOP, ESPP & Employee Benefits
+Description: Corporate benefits advisory services in India. ESOP/ESPP guidance, gratuity planning, and employee benefits optimization for professionals.
+Keywords: corporate benefits India, ESOP advisory, ESPP planning, employee benefits, gratuity planning, salary structuring
+
+FAQ PAGE:
+Title: Financial Planning FAQ - Common Questions About Investment & Planning
+Description: Get answers to common questions about financial planning, investment advisory, and financial services in India from licensed financial advisors.
+Keywords: financial planning FAQ, investment questions, financial advisory FAQ, planning queries
+
+RESOURCES PAGE:
+Title: Financial Planning Resources - Guides, Checklists & Tools India
+Description: Free financial planning resources, guides, and tools for Indian investors. Download checklists, calculators, and educational materials.
+Keywords: financial planning resources, investment guides, financial tools India, planning checklists
+
+CONTACT PAGE:
+Title: Contact Phuria Consultancy - Book Free Financial Consultation India
+Description: Contact our licensed financial advisors in India for a free consultation. Get personalized financial planning and investment advisory services.
+Keywords: contact financial advisor India, free consultation, financial planning consultation, investment advisory contact
+
+SOCIAL MEDIA META TAGS:
+======================
+
+Facebook/Open Graph:
+og:title: Phuria Consultancy - Licensed Financial Advisory India
+og:description: Expert financial planning and investment advisory services for Indian professionals and families. Book your free consultation today.
+og:image: [URL to professional team photo or logo]
+og:url: [Website URL]
+og:type: website
+
+Twitter Card:
+twitter:card: summary_large_image
+twitter:title: Phuria Consultancy - Licensed Financial Advisory India
+twitter:description: Expert financial planning and investment advisory services for Indian professionals and families.
+twitter:image: [URL to professional team photo or logo]
+
+LINKEDIN:
+title: Phuria Consultancy - Licensed Financial Advisory Services India
+description: Comprehensive financial planning, investment advisory, and wealth management services for professionals and families across India.

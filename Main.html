@@ -1,50 +1,331 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Financial Advisor Website</title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phuria Consultancy - Licensed Financial Advisory India | Financial Planning & Investment Services</title>
+    <meta name="description" content="Licensed financial advisor India offering comprehensive financial planning, mutual fund SIP, retirement planning, tax optimization, and goal-based investing for professionals and families.">
+    <meta name="keywords" content="financial advisor India, financial planning, retirement planning India, education planning, mutual fund SIP India, tax planning India, estate planning India, ESOP advisory, goal-based investing">
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <header>
-      <h1>Financial Advisor</h1>
-      <nav>
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <!-- Google Analytics placeholder -->
+    <!-- Google Tag Manager placeholder -->
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Phuria Consultancy</h1>
+                <span class="tagline">Licensed Financial Advisory</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="cta-button primary" onclick="scrollToContact()">Book Free Consultation</button>
+            </nav>
+        </div>
     </header>
+
     <main>
-      <section id="services">
-        <h2>Our Services</h2>
-        <ul>
-          <li>Investment Planning</li>
-          <li>Retirement Planning</li>
-          <li>Estate Planning</li>
-          <li>Tax Planning</li>
-          <li>Education Planning</li>
-        </ul>
-      </section>
-      <section id="about">
-        <h2>About Us</h2>
-        <p>We are a team of experienced financial advisors dedicated to helping you achieve your financial goals.</p>
-      </section>
-      <section id="contact">
-        <h2>Contact Us</h2>
-        <form>
-          <label for="name">Name:</label>
-          <input type="text" id="name" name="name" required>
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
-          <label for="message">Message:</label>
-          <textarea id="message" name="message"></textarea>
-          <button type="submit">Send</button>
-        </form>
-      </section>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Secure Your Financial Future with Expert Guidance</h1>
+                    <div class="hero-subheads">
+                        <h2>Comprehensive financial planning tailored for Indian professionals and families</h2>
+                        <h2>Licensed advisors helping you build wealth through disciplined investing</h2>
+                        <h2>Goal-based strategies for retirement, education, and life milestones</h2>
+                    </div>
+                    <div class="hero-ctas">
+                        <button class="cta-button primary large" onclick="scrollToContact()">Book a Free 20-Min Consultation</button>
+                        <button class="cta-button secondary large" onclick="scrollToServices()">Get a Personalised Plan</button>
+                        <button class="cta-button tertiary large" onclick="scrollToResources()">Start Goal Planning</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Our Financial Advisory Services</h2>
+                <p class="section-subtitle">Comprehensive solutions for all your financial needs</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Financial Planning & Goal Setting</h3>
+                        <p>Create a roadmap for your financial future with personalized cash flow analysis, goal prioritization, and realistic timelines that align with your life stage and aspirations.</p>
+                        <span class="service-tag">Foundation</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Investment Planning</h3>
+                        <p>Build wealth through diversified portfolios including mutual funds (SIP & lump sum), direct equity, ETFs, bonds, government schemes, real estate, gold, and alternative investments.</p>
+                        <span class="service-tag">Growth</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Retirement Planning</h3>
+                        <p>Secure your golden years with corpus modeling, safe withdrawal strategies, NPS/EPF optimization, and annuity planning tailored to your retirement goals.</p>
+                        <span class="service-tag">Security</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Education Planning</h3>
+                        <p>Fund your children's dreams with inflation-adjusted education planning, goal-based funding strategies, and phased investment approaches for school and college expenses.</p>
+                        <span class="service-tag">Future</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Insurance & Risk Management</h3>
+                        <p>Protect your family's financial security with comprehensive life, health, and critical illness coverage, plus term vs non-term analysis for optimal protection.</p>
+                        <span class="service-tag">Protection</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Tax Planning & Optimization</h3>
+                        <p>Maximize your savings through strategic tax planning, tax-saving investments, capital gains optimization, and tax-efficient withdrawal strategies.</p>
+                        <span class="service-tag">Efficiency</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Estate Planning & Wills</h3>
+                        <p>Ensure smooth wealth transfer with proper beneficiary structuring, trust setup, nominee arrangements, and succession planning for your family's future.</p>
+                        <span class="service-tag">Legacy</span>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Corporate & Employee Benefits</h3>
+                        <p>Optimize your employee benefits including ESOP/ESPP advisory, gratuity planning, leave encashment strategies, and salary structuring for maximum value.</p>
+                        <span class="service-tag">Corporate</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Why Choose Phuria Consultancy?</h2>
+                        <p>We are licensed financial advisors committed to providing transparent, personalized guidance that puts your family's future first. Our approach combines deep market knowledge with genuine care for your long-term success.</p>
+                        
+                        <div class="benefits">
+                            <div class="benefit-item">
+                                <h4>Licensed & Regulated</h4>
+                                <p>Fully licensed financial advisors adhering to all regulatory requirements and best practices.</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>Personalized Approach</h4>
+                                <p>Every plan is tailored to your unique situation, goals, and risk tolerance.</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>Transparent Communication</h4>
+                                <p>Clear, jargon-free explanations with regular reviews and updates on your progress.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <p>"Phuria helped us create a clear roadmap for our children's education and our retirement. Their systematic approach gave us confidence in our financial decisions."</p>
+                        <div class="testimonial-author">
+                            <strong>Rajesh & Priya Sharma</strong>
+                            <span>Software Professionals, Bangalore</span>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <p>"The tax planning strategies they suggested saved us significantly while building our investment portfolio. Highly recommend their expertise."</p>
+                        <div class="testimonial-author">
+                            <strong>Dr. Amit Kumar</strong>
+                            <span>Medical Professional, Delhi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <p>"As a business owner, their ESOP advisory and corporate benefit optimization was exactly what I needed. Professional and trustworthy."</p>
+                        <div class="testimonial-author">
+                            <strong>Sunita Mehta</strong>
+                            <span>Business Owner, Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="resources">
+            <div class="container">
+                <h2 class="section-title">Free Resources</h2>
+                <p class="section-subtitle">Download our comprehensive guides to start your financial planning journey</p>
+                <div class="resources-grid">
+                    <div class="resource-item">
+                        <h3>Financial Planning Checklist</h3>
+                        <p>Step-by-step guide to assess your current financial position and plan for the future.</p>
+                        <button class="cta-button secondary">Download PDF</button>
+                    </div>
+                    <div class="resource-item">
+                        <h3>Investment Strategy Guide</h3>
+                        <p>Understand different investment options and how to build a diversified portfolio.</p>
+                        <button class="cta-button secondary">Download PDF</button>
+                    </div>
+                    <div class="resource-item">
+                        <h3>Tax Planning Calendar</h3>
+                        <p>Year-round tax planning strategies and important deadlines to maximize your savings.</p>
+                        <button class="cta-button secondary">Download PDF</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question">What makes Phuria Consultancy different from other financial advisors?</button>
+                        <div class="faq-answer">
+                            <p>We are licensed financial advisors who provide personalized, transparent guidance without any hidden fees. Our approach focuses on your long-term goals with regular reviews and clear communication throughout your financial journey.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you provide guaranteed returns on investments?</button>
+                        <div class="faq-answer">
+                            <p>No financial advisor can guarantee returns. We help you build diversified portfolios based on your risk profile and goals, with historical performance data and transparent risk assessment. All investments carry market risks.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">How do you charge for your services?</button>
+                        <div class="faq-answer">
+                            <p>Our fee structure is transparent and discussed upfront. We offer both fee-based and commission-based models depending on your needs. The first consultation is always free to help you understand our value proposition.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Can you help with existing investments and policies?</button>
+                        <div class="faq-answer">
+                            <p>Absolutely. We provide portfolio reviews, policy analysis, and optimization strategies for your existing investments. We can help you understand what you have and suggest improvements where needed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Ready to Start Your Financial Journey?</h2>
+                <p class="section-subtitle">Book a free 20-minute consultation to discuss your financial goals</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <strong>Phone:</strong>
+                                <a href="tel:+91-XXXXX-XXXXX">+91-XXXXX-XXXXX</a>
+                            </div>
+                            <div class="contact-method">
+                                <strong>WhatsApp:</strong>
+                                <a href="https://wa.me/91XXXXXXXXXX">+91-XXXXXXXXXX</a>
+                            </div>
+                            <div class="contact-method">
+                                <strong>Email:</strong>
+                                <a href="mailto:info@phuriaconsultancy.com">info@phuriaconsultancy.com</a>
+                            </div>
+                        </div>
+                        <div class="consultation-cta">
+                            <p><strong>We are licensed financial advisors and available for personalised consultations.</strong></p>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="financial-planning">Financial Planning</option>
+                                <option value="investment-planning">Investment Planning</option>
+                                <option value="retirement-planning">Retirement Planning</option>
+                                <option value="education-planning">Education Planning</option>
+                                <option value="insurance">Insurance & Risk Management</option>
+                                <option value="tax-planning">Tax Planning</option>
+                                <option value="estate-planning">Estate Planning</option>
+                                <option value="corporate-benefits">Corporate Benefits</option>
+                                <option value="portfolio-review">Portfolio Review</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell us about your financial goals</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Briefly describe your current financial situation and what you'd like to achieve..."></textarea>
+                        </div>
+                        <button type="submit" class="cta-button primary large">Book Free Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer>
-      <p>&copy; 2023 Financial Advisor</p>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Phuria Consultancy</h3>
+                    <p>Licensed Financial Advisory Services</p>
+                    <p>Empowering families to achieve their financial dreams through expert guidance and personalized planning.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Financial Planning</a></li>
+                        <li><a href="#services">Investment Advisory</a></li>
+                        <li><a href="#services">Retirement Planning</a></li>
+                        <li><a href="#services">Tax Planning</a></li>
+                        <li><a href="#services">Insurance Advisory</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: +91-XXXXX-XXXXX</p>
+                    <p>Email: info@phuriaconsultancy.com</p>
+                    <p>WhatsApp: +91-XXXXXXXXXX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Phuria Consultancy. All rights reserved.</p>
+                <p class="disclaimer">This is not financial advice. For personalized guidance on your investments and financial planning, please consult a licensed financial advisor.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Backend.js"></script>
+</body>
+</html>al Advisor</p>
     </footer>
   </body>
 </html>
